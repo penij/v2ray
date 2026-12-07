@@ -5,6 +5,7 @@ vless://443f76d7-b21d-4d32-a429-7a78866246a6@snapp.ir:2083?alpn=http%2F1.1&encry
 vmess://eyJhZGQiOiI5NC4xODQuMTguMTMwIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjQ1ZGM1MDg2LWYzMGQtNGIzNC1hYWM0LTYxMmMwNzQyNDNjOCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiNDQ1ODAiLCJwcyI6IlBlblZQTjI3NjA4NTUiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 vless://07cd28ac-8940-27be-a2a5-1698eb72647a@87.107.194.110:1631?path=/&security=&encryption=none&type=httpupgrade#PenVPN7070213
 ss://80e8d575-4dff-4548-9baf-c004c4208cc7@86.38.214.24:443?security=tls&sni=de2ocean.mohamadphp.ir&type=grpc&serviceName=vless-grpc#PenVPN656342
+ss://50414e45-4c5f-5a45-5553-2f2dd630eb13@45.131.209.239:2083?path=/stream/PANEL_ZEUS/2f2dd630eb13&security=tls&encryption=none&host=49zbw8e1u7ps.samanlolom3.workers.dev&type=ws&insecure=0&fp=unsafe&allowInsecure=0&sni=49zbw8e1u7ps.samanlolom3.workers.dev#PenVPN7070340
 vless://50414e45-4c5f-5a45-5553-cb1761775307@45.131.210.163:443?path=%2Fstream%2FPANEL_ZEUS%2Fcb1761775307%2Floc-0&security=tls&host=dyzi5veguhzs.y09920213769.workers.dev&type=ws&fp=unsafe&sni=dyzi5veguhzs.y09920213769.workers.dev#PenVPN6895348
 ss://83afd88f-200f-4d89-bfc7-66eff160c1d8@208.103.161.32:443?path=/sg-melbi&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&type=ws&allowInsecure=0&sni=josni.hoyes.cloudns.ch#PenVPN1107854
 ss://4db5388a-02df-4db8-9be1-15b9a146f05e@14.102.229.229:2087?security=tls&sni=homa.mattservers.ir&type=ws&host=homa.mattservers.ir&fp=chrome&alpn=h2#PenVPN656347
@@ -12,6 +13,7 @@ ss://e86747a1-5b56-4a36-a4d3-6f562112eebd@j1.litiran.ir:2083?path=%2F&security=t
 ss://84ec512f-36c1-4fd3-93ee-f04f1307e7fd@cache-cdn.uploadboy.info:443?path=/api/v1/flights/dest-gb/price-stream&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=www.comoiran.ir&fp=chrome&type=ws&allowInsecure=0&sni=www.comoiran.ir#PenVPN6896690
 ss://84ec512f-36c1-4fd3-93ee-f04f1307e7fd@cdn.uploadboy.info:443?path=/api/v1/flights/dest-de/price-stream&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=www.comoiran.ir&fp=chrome&type=ws&allowInsecure=0&sni=www.comoiran.ir#PenVPN6896688
 ss://48198295-b7ba-4b5c-8d85-085d55a6c869@103.169.142.136:443?security=tls&sni=xin667.ylks.link&type=ws&path=%2Fblue#PenVPN599288
+ss://50414e45-4c5f-5a45-5553-2f2dd630eb13@45.131.209.239:2052?path=/stream/PANEL_ZEUS/2f2dd630eb13&security=none&encryption=none&host=49zbw8e1u7ps.samanlolom3.workers.dev&type=ws#PenVPN7070280
 ss://a13df940-020c-465f-bc89-ee5279b5cd6a@103.169.142.181:443?security=tls&sni=jpb.ylks01.eu.org&type=ws&path=%2F#PenVPN656377
 vless://a13df940-020c-465f-bc89-ee5279b5cd6a@103.169.142.181:443?security=tls&sni=jpb.ylks01.eu.org&type=ws&path=%2F#PenVPN656375
 ss://6202b230-417c-4d8e-b624-0f71afa9c75d@154.197.64.30:8880?path=/&security=none&encryption=none&host=vms.lifetime36.workers.dev&type=ws#PenVPN1107757
@@ -26,5 +28,3 @@ ss://00000000-0000-0001-0000-000000000000@212.41.28.104:443?flow=&type=tcp&heade
 vless://00000000-0000-0001-0000-000000000000@212.41.28.104:443?flow=&type=tcp&headerType=none&security=tls&sni=akzvjfpucditncujua.fcloudservices.site&alpn=http/1.1,h2&fp=chrome#PenVPN6895478
 vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@172.67.144.200:80?security=none&type=ws&host=us3.rtacg.com&path=/#PenVPN658242
 ss://2fb565a6-5f13-4342-a4b9-8fbeb72cdb0c@48.102.216.95:8444?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&fp=edge&sni=www.samsung.com&pbk=ZKd5bjQ8ACciPQo_0ol7WEkUYUjGXaK9fMciQkFurF4&sid=b4c823#PenVPN6722163
-vless://1b03671f-61bc-4aa9-86b6-92ec7ac8abe8@45.84.1.42:25565?security=reality&encryption=none&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&host=/?TELEGRAMMARAMBASHIMARAMBASHIMARAMBASHIMARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=kookas.fi&sid=43dcff52289b81e6#PenVPN2760567
-ss://0d2d64a3-1d92-4c65-b293-d5a648d2b078@81.12.35.127:45903?type=tcp&security=none&headerType=none&encryption=none#PenVPN2760856
