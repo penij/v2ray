@@ -1,10 +1,11 @@
-vless://0d2d64a3-1d92-4c65-b293-d5a648d2b078@81.12.35.127:45903?type=tcp&security=none&headerType=none&encryption=none#PenVPN2760849
 vmess://eyJhZGQiOiI5NC4xODQuMTguMTMwIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjQ1ZGM1MDg2LWYzMGQtNGIzNC1hYWM0LTYxMmMwNzQyNDNjOCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiNDQ1ODAiLCJwcyI6IlBlblZQTjI3NjA4NTUiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
-ss://0d2d64a3-1d92-4c65-b293-d5a648d2b078@81.12.35.127:45903?type=tcp&security=none&headerType=none&encryption=none#PenVPN2760856
+vless://d1c44dee-3a4c-47eb-bfd0-bc5a15ac7d5f@arvancloud.ir:2095?encryption=none&security=none&type=ws&host=dashboard.hamrahconff.ir&path=%2Fpgcfws-r4#PenVPN600895
 ss://d1c44dee-3a4c-47eb-bfd0-bc5a15ac7d5f@arvancloud.ir:2095?encryption=none&security=none&type=ws&host=dashboard.hamrahconff.ir&path=%2Fpgcfws-r4#PenVPN600896
+ss://ad295072-0049-4981-a9aa-6314c43e87e5@n4.fernstatic.com:443?type=xhttp&headerType=none&security=reality&encryption=none&sni=n4.fernstatic.com&fp=chrome&pbk=0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo&sid=3b1a6acf74e481e7&path=/&mode=auto#PenVPN6719658
 vless://ad295072-0049-4981-a9aa-6314c43e87e5@n4.fernstatic.com:443?type=xhttp&headerType=none&security=reality&encryption=none&sni=n4.fernstatic.com&fp=chrome&pbk=0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo&sid=3b1a6acf74e481e7&path=/&mode=auto#PenVPN6719458
 vless://8f61d1d6-8e48-45f9-a0aa-700adf99a2f9@love.getsrvbot.xyz:443?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=love.getsrvbot.xyz&fp=firefox&security=reality&pbk=x1lAN9wifZEuBBLwPkgsQ6W1XxhHLVlkgYN1K5vrGUQ&sid=386de82f0ed53b98#PenVPN6719365
-vless://d1c44dee-3a4c-47eb-bfd0-bc5a15ac7d5f@arvancloud.ir:2095?encryption=none&security=none&type=ws&host=dashboard.hamrahconff.ir&path=%2Fpgcfws-r4#PenVPN600895
+vless://0d2d64a3-1d92-4c65-b293-d5a648d2b078@81.12.35.127:45903?type=tcp&security=none&headerType=none&encryption=none#PenVPN2760849
+ss://0d2d64a3-1d92-4c65-b293-d5a648d2b078@81.12.35.127:45903?type=tcp&security=none&headerType=none&encryption=none#PenVPN2760856
 ss://83afd88f-200f-4d89-bfc7-66eff160c1d8@208.103.161.32:443?path=/sg-melbi&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&type=ws&allowInsecure=0&sni=josni.hoyes.cloudns.ch#PenVPN1107854
 ss://a13df940-020c-465f-bc89-ee5279b5cd6a@103.169.142.181:443?security=tls&sni=jpb.ylks01.eu.org&type=ws&path=%2F#PenVPN656377
 ss://80e8d575-4dff-4548-9baf-c004c4208cc7@86.38.214.24:443?security=tls&sni=de2ocean.mohamadphp.ir&type=grpc&serviceName=vless-grpc#PenVPN656342
@@ -23,7 +24,6 @@ vless://7d1294f2-5a7a-45a8-8747-241116dcf961@62.238.58.68:8443?security=reality&
 ss://fd840340-8bc1-401c-b00c-cfdfd26c6088@192.0.54.100:8080?path=/perfix&security=none&encryption=mlkem768x25519plus.native.0rtt.PGBdKVRwKoUGQBWQCvtrjb_zw8Yg-3Z3g7lKzgJpBSg&host=retre7fgyiuohipojpiknnmhgjlkjjkhjgcxfgghhhgjbknk.tolkoshk.ir&type=httpupgrade#PenVPN1108001
 vless://dc8e0f03-beda-4101-84b4-1b6c84f6dbec@95.216.182.174:443?security=reality&encryption=none&pbk=K5KIrQJZH83V1G9MUOYlNy24_4Ntg8U_ngt5p7_EMFc&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=29b55f87#PenVPN6720422
 ss://4db5388a-02df-4db8-9be1-15b9a146f05e@14.102.229.229:2087?security=tls&sni=homa.mattservers.ir&type=ws&host=homa.mattservers.ir&fp=chrome&alpn=h2#PenVPN656347
-ss://ad295072-0049-4981-a9aa-6314c43e87e5@n4.fernstatic.com:443?type=xhttp&headerType=none&security=reality&encryption=none&sni=n4.fernstatic.com&fp=chrome&pbk=0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo&sid=3b1a6acf74e481e7&path=/&mode=auto#PenVPN6719658
 ss://00000000-0000-0001-0000-000000000000@212.41.28.104:443?flow=&type=tcp&headerType=none&security=tls&sni=akzvjfpucditncujua.fcloudservices.site&alpn=http/1.1,h2&fp=chrome#PenVPN6895675
 vless://96c05d38-f509-4968-8970-4a11918983ec@fi.alderfield.apruxdomain.xyz:8443?mode=gun&security=reality&encryption=none&pbk=ACtNYtT9w2oh_-shJyT9eG-X_DzCy0MN2JIG4EUAwCw&fp=chrome&type=grpc&serviceName=api&sni=chatgpt.com#PenVPN6896289
 ss://dc8e0f03-beda-4101-84b4-1b6c84f6dbec@95.216.182.174:443?security=reality&encryption=none&pbk=K5KIrQJZH83V1G9MUOYlNy24_4Ntg8U_ngt5p7_EMFc&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=29b55f87#PenVPN6721415
@@ -33,12 +33,12 @@ vless://00000000-0000-0001-0000-000000000000@212.41.28.104:443?flow=&type=tcp&he
 ss://84ec512f-36c1-4fd3-93ee-f04f1307e7fd@cache-cdn.uploadboy.info:443?path=/api/v1/flights/dest-gb/price-stream&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=www.comoiran.ir&fp=chrome&type=ws&allowInsecure=0&sni=www.comoiran.ir#PenVPN6896690
 vless://22c15b3f-e205-48e2-9b30-1a2c3480e7b2@love.ns.cloudflare.com:80?security=&encryption=none&host=sRv80.hAMiIbaR.CoM&type=ws#PenVPN860611
 ss://8f61d1d6-8e48-45f9-a0aa-700adf99a2f9@love.getsrvbot.xyz:443?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=love.getsrvbot.xyz&fp=firefox&security=reality&pbk=x1lAN9wifZEuBBLwPkgsQ6W1XxhHLVlkgYN1K5vrGUQ&sid=386de82f0ed53b98#PenVPN6719563
+vless://4bf21c3c-b27c-457c-8dd3-41b32b13b011@56.228.1.76:2080?encryption=none&security=tls&fp=chrome&alpn=h2,http/1.1&type=tcp&headerType=none#PenVPN6896449
 ss://5f3e8043-289f-0004-98e1-3d07f30b8140@37.46.199.138:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&security=reality&sid=1c3e8241a8743df9&sni=brointelengence.com&type=tcp#PenVPN6897099
 vless://96c05d38-f509-4968-8970-4a11918983ec@177.202.65.183:8443?mode=gun&security=reality&encryption=none&pbk=ACtNYtT9w2oh_-shJyT9eG-X_DzCy0MN2JIG4EUAwCw&fp=chrome&type=grpc&serviceName=api&sni=chatgpt.com#PenVPN6896288
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3aGxxQlVBSnY1ak9mUndOU1piYnBh@185.223.93.28:42564#PenVPN2760861
-vless://23ebaa5f-fa9c-4fd5-917d-047f7f453002@188.130.154.155:443?security=reality&encryption=none&pbk=JfOTod7n8zwpBfKByocU2R5EFA2RdhyEHCEOPSFpjAI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.digitalocean.com&sid=9a19a5af8fe76529#PenVPN6719372
 vless://4bf21c3c-b27c-457c-8dd3-41b32b13b011@56.228.1.76:8052?encryption=mlkem768x25519plus.native.0rtt.D2x5peX3JAQ7G4bBLUAI6Id55jxZBnnNPRTMyfzvLQg&fp=chrome&pbk=ygdZWSeaO7-Cg6RLUxSYeU_CeFMEWipC2C40YtsBojU&security=reality&sid=ef&sni=timeline.www.cloudflare.com&spx=/8df755e5f5cd954&type=tcp#PenVPN6896450
-vless://4bf21c3c-b27c-457c-8dd3-41b32b13b011@56.228.1.76:2080?encryption=none&security=tls&fp=chrome&alpn=h2,http/1.1&type=tcp&headerType=none#PenVPN6896449
+vless://23ebaa5f-fa9c-4fd5-917d-047f7f453002@188.130.154.155:443?security=reality&encryption=none&pbk=JfOTod7n8zwpBfKByocU2R5EFA2RdhyEHCEOPSFpjAI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.digitalocean.com&sid=9a19a5af8fe76529#PenVPN6719372
 ss://2b8588f9-ae0f-4ed7-a250-273f10827230@ona.cryo-networks.com:443?security=reality&encryption=none&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=graphs.4cdn.de&sid=eb11f7630faaaf60#PenVPN6896920
 ss://23ebaa5f-fa9c-4fd5-917d-047f7f453002@188.130.154.155:443?security=reality&encryption=none&pbk=JfOTod7n8zwpBfKByocU2R5EFA2RdhyEHCEOPSFpjAI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.digitalocean.com&sid=9a19a5af8fe76529#PenVPN6719570
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt3.h1clayd.click:443?security=reality&encryption=none&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&headerType=&fp=chrome&type=tcp&sni=bdc5a0t.lt3.h1clayd.click&sid=0b7a02ad3ef5b4e3#PenVPN6896232
