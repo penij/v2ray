@@ -19,6 +19,7 @@ ss://1d07b529-16b4-4570-9e16-2512a59ebd24@141.101.120.247:2053?alpn=http%2F1.1&e
 ss://1d07b529-16b4-4570-9e16-2512a59ebd24@162.159.135.126:2053?alpn=http%2F1.1&encryption=none&fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22delay%22%3A%225-15%22%2C%22delays%22%3A%5B%225-15%22%5D%2C%22length%22%3A%2210-30%22%2C%22lengths%22%3A%5B%2210-30%22%5D%2C%22packets%22%3A%22tlshello%22%7D%2C%22type%22%3A%22fragment%22%7D%5D%7D&fp=chrome&host=cdn.velqarion.ir&path=%2Fe299f0bbdf&security=tls&sni=cdn.velqarion.ir&type=ws#PenVPN6897586
 vless://443f76d7-b21d-4d32-a429-7a78866246a6@snapp.ir:2083?alpn=http%2F1.1&encryption=none&fp=chrome&host=ws.amiranvpn.shop&path=%2Fhelpai&security=tls&sni=&type=ws#PenVPN7070055
 ss://80e8d575-4dff-4548-9baf-c004c4208cc7@86.38.214.24:443?security=tls&sni=de2ocean.mohamadphp.ir&type=grpc&serviceName=vless-grpc#PenVPN656342
+ss://50414e45-4c5f-5a45-5553-2f2dd630eb13@45.131.209.239:2052?path=/stream/PANEL_ZEUS/2f2dd630eb13&security=none&encryption=none&host=49zbw8e1u7ps.samanlolom3.workers.dev&type=ws#PenVPN7070280
 ss://a13df940-020c-465f-bc89-ee5279b5cd6a@103.169.142.181:443?security=tls&sni=jpb.ylks01.eu.org&type=ws&path=%2F#PenVPN656377
 ss://a13df940-020c-465f-bc89-ee5279b5cd6a@154.92.9.30:2083?security=tls&sni=hkh.ylks.xyz&type=ws&path=%2Fyoutube-%E7%94%B1%E9%9B%B6%E9%96%8B%E5%A7%8B#PenVPN299792
 vless://2ea2719c-23e1-4cde-b192-c8652d55d9e5@141.101.123.232:443?encryption=none&fp=chrome&host=cfnode-11ivy8.pages.dev&path=/ws&security=tls&sni=cfnode-11ivy8.pages.dev&type=ws#PenVPN6896646
@@ -27,4 +28,3 @@ vless://22c15b3f-e205-48e2-9b30-1a2c3480e7b2@love.ns.cloudflare.com:80?security=
 vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.17.147.43:80?type=ws&host=us3.rtacg.com&path=%2F#PenVPN656406
 ss://a3875c94-e968-404c-b62d-5a292d20e6d8@104.16.171.121:80?encryption=none&security=none&type=ws&host=polished-limit-deb9-ppal03.latopi8673.workers.dev&path=/?ed=2560#PenVPN1107852
 vless://eeb6823c-b926-4ea2-866a-5542edd26e59@172.64.144.82:443?encryption=none&type=ws&security=tls&path=%2F&host=t1s1.rittbo.kdns.fr&sni=t1s1.rittbo.kdns.fr&insecure=0&allowInsecure=0#PenVPN237450
-vless://1d07b529-16b4-4570-9e16-2512a59ebd24@190.93.246.178:2053?alpn=http%2F1.1&encryption=none&fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22delay%22%3A%225-15%22%2C%22delays%22%3A%5B%225-15%22%5D%2C%22length%22%3A%2210-30%22%2C%22lengths%22%3A%5B%2210-30%22%5D%2C%22packets%22%3A%22tlshello%22%7D%2C%22type%22%3A%22fragment%22%7D%5D%7D&fp=chrome&host=cdn.velqarion.ir&path=%2Fe299f0bbdf&security=tls&sni=cdn.velqarion.ir&type=ws#PenVPN6895337
