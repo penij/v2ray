@@ -23,8 +23,8 @@ vless://48198295-b7ba-4b5c-8d85-085d55a6c869@103.169.142.136:443?security=tls&sn
 ss://a13df940-020c-465f-bc89-ee5279b5cd6a@103.169.142.181:443?security=tls&sni=jpb.ylks01.eu.org&type=ws&path=%2F#PenVPN656377
 vless://a13df940-020c-465f-bc89-ee5279b5cd6a@103.169.142.181:443?security=tls&sni=jpb.ylks01.eu.org&type=ws&path=%2F#PenVPN656375
 ss://6202b230-417c-4d8e-b624-0f71afa9c75d@154.197.64.30:8880?path=/&security=none&encryption=none&host=vms.lifetime36.workers.dev&type=ws#PenVPN1107757
-ss://6202b230-417c-4d8e-b624-0f71afa9c75d@192.0.63.30:8880?path=/&security=none&encryption=none&host=vms.lifetime36.workers.dev&type=ws#PenVPN1107758
 vless://84ec512f-36c1-4fd3-93ee-f04f1307e7fd@cache-cdn.uploadboy.info:443?path=/api/v1/flights/dest-gb/price-stream&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=www.comoiran.ir&fp=chrome&type=ws&allowInsecure=0&sni=www.comoiran.ir#PenVPN6895724
+ss://6202b230-417c-4d8e-b624-0f71afa9c75d@192.0.63.30:8880?path=/&security=none&encryption=none&host=vms.lifetime36.workers.dev&type=ws#PenVPN1107758
+ss://2412bd96-925b-43f2-81d1-0ed4f0793699@79.137.192.2:443?security=reality&encryption=none&pbk=zcA1E7_aUxhHP1B4po52NeviW16smzEqcyb2qiQYaTc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.cloudflare.steamstatic.com#PenVPN793337
+vless://2412bd96-925b-43f2-81d1-0ed4f0793699@79.137.192.2:443?security=reality&encryption=none&pbk=zcA1E7_aUxhHP1B4po52NeviW16smzEqcyb2qiQYaTc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.cloudflare.steamstatic.com#PenVPN793336
 vless://84ec512f-36c1-4fd3-93ee-f04f1307e7fd@cdn.uploadboy.info:443?path=/api/v1/flights/dest-de/price-stream&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=www.comoiran.ir&fp=chrome&type=ws&allowInsecure=0&sni=www.comoiran.ir#PenVPN6895722
-vless://ad295072-0049-4981-a9aa-6314c43e87e5@n4.fernstatic.com:443?type=xhttp&headerType=none&security=reality&encryption=none&sni=n4.fernstatic.com&fp=chrome&pbk=0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo&sid=3b1a6acf74e481e7&path=/&mode=auto#PenVPN6719458
-ss://ad295072-0049-4981-a9aa-6314c43e87e5@n4.fernstatic.com:443?type=xhttp&headerType=none&security=reality&encryption=none&sni=n4.fernstatic.com&fp=chrome&pbk=0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo&sid=3b1a6acf74e481e7&path=/&mode=auto#PenVPN6719658
