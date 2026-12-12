@@ -49,10 +49,12 @@ ss://fd840340-8bc1-401c-b00c-cfdfd26c6088@192.0.54.100:8080?path=/perfix&securit
 ss://c414a4dd-8d6f-48e3-a5b9-e5be24d28117@204.168.184.38:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U&security=reality&sid=af6bd9c40ec3b19b&sni=sberbank.ru&type=tcp#PenVPN7072117
 ss://e249a4d4-4264-4298-9a96-12a7a501db6a@85.192.30.250:4443?security=reality&encryption=none&pbk=uES_htUBRFzSSCbHU2Bxk5D3mtQmKfSKhD8pmzZmRxc&headerType=none&fp=qq&type=tcp&sni=max.ru#PenVPN7740229
 vless://33965d4f-f9bd-4437-8867-ed705b435518@201.24.49.53:4100?type=ws&security=none&path=/v1#PenVPN7833047
+vless://a297506d-7144-40dd-95a8-8f36294ca7ba@144.31.166.216:8443?mode=gun&security=reality&encryption=none&pbk=P_cdQAUz9wosfHFZp0XcKe5b9cWb0YdBVOA3F9MpPhg&fp=firefox&type=grpc&serviceName=api&sni=chatgpt.com#PenVPN7894692
 vless://32949baa-dd13-41e0-bd3e-63f42432f5d9@46.8.210.128:443?alpn=h2&encryption=none&fp=qq&mode=gun&security=tls&serviceName=6abab4e36397&sni=app.fan-video.study&type=grpc#PenVPN7832991
 vless://IMBAVPN_ebe820b6_1_1@155.212.190.83:443?security=reality&encryption=none&pbk=bdfd_LB5pYNEg8uYGOikTbAiGnRcvdla0EG5jr99gR0&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&spx=%2FTRwCijNnVTcT8OH&type=tcp&flow=xtls-rprx-vision&sni=amd.com&sid=02#PenVPN7288861
 ss://32949baa-dd13-41e0-bd3e-63f42432f5d9@46.8.210.128:443?alpn=h2&encryption=none&fp=qq&mode=gun&security=tls&serviceName=6abab4e36397&sni=app.fan-video.study&type=grpc#PenVPN7833846
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJVTlieHF1SzFxMXAzRmM1VkVVeU02YzFUZFl4VjFRNA==@iran.masterteam.ir:1405#PenVPN7751891
+ss://a297506d-7144-40dd-95a8-8f36294ca7ba@144.31.166.216:8443?mode=gun&security=reality&encryption=none&pbk=P_cdQAUz9wosfHFZp0XcKe5b9cWb0YdBVOA3F9MpPhg&fp=firefox&type=grpc&serviceName=api&sni=chatgpt.com#PenVPN7894693
 ss://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?mode=auto&pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&path=%2FBetForward&security=tls&encryption=none&insecure=0&host=sos.zompen.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=sos.zompen.ir#PenVPN7281465
 ss://44674be3-f15e-4be9-9f87-4e9b3ded106f@144.31.217.217:443?mode=gun&security=reality&encryption=none&pbk=0i_3nil6CswXhfaGCDcvTnpazWsXt6g3odPoMnIbcRs&fp=randomized&spx=%2Fv%2F7zpgaxfzqzed6&type=grpc&serviceName=e5a7bdb1f8ee&sni=neaf2fd.meshstatic.uk&sid=963e48fffa28d49f#PenVPN7770656
 vless://2cd5f052-6455-4153-b7d3-0545184dc64c@201.24.49.69:4100?encryption=none&path=%2Fv1&security=none&type=ws#PenVPN7833038
@@ -83,9 +85,7 @@ vless://43875cea-4940-4e9c-8362-b3858171968f@fi1.detectivegame.world:8010?path=/
 ss://bb6ce925-d8ca-4e5b-b6cd-deee7d661fc2@62.182.195.45:8378?security=none&path=%2Fupd&mode=stream-up&encryption=mlkem768x25519plus.native.0rtt.Cr5G5PERCI4Y0TC_zr5C5nlVNUrt-gMLUtI7o-P6XU8&type=xhttp#PenVPN7788896
 vless://9ce32242-557a-4d18-864d-c9c385b3dfa4@170.114.45.6:80?security=none&type=ws&host=matrix.learnpodedu.com&path=/#PenVPN7886563
 trojan://LcICDcp%21jD9TFV%24NbH@dl2uf-ivdezilz3e86rk18.hhvt37tjm2xbosql5hxogn-y.workers.dev:443?path=%2Ftr%2Fpg4wM48V9O859nmqsJg22EOFKN4S570y%3Fed%3D2560&security=tls&alpn=http%2F1.1&insecure=0&host=dl2uf-ivdezilz3e86rk18.hhvt37tjm2xbosql5hxogn-y.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=dl2uF-iVdeZILZ3E86rK18.Hhvt37tjm2XBOsQL5HXogN-Y.woRKERS.dEv#PenVPN7834173
-ss://64aad118-14c5-4491-a8c7-3e3a59e6df3b@ff05a44a5f66bea1.5g6.ir:8012?security=&encryption=mlkem768x25519plus.native.0rtt.cjNsKS-ph3cn4zvevL7UCxmBgPo0nLKCotefOecfwys&headerType=none&type=tcp#PenVPN7588206
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpCTkR0VTkxeDhlT2dleEg5Zm5rV0FBPT0@62.60.217.179:5201#PenVPN7822863
-vless://64aad118-14c5-4491-a8c7-3e3a59e6df3b@ff05a44a5f66bea1.5g6.ir:8012?security=&encryption=mlkem768x25519plus.native.0rtt.cjNsKS-ph3cn4zvevL7UCxmBgPo0nLKCotefOecfwys&headerType=none&type=tcp#PenVPN7588205
 ss://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@docs.plumstatic.com:443?path=%2Fws&security=tls&encryption=none&fp=chrome&type=ws&allowInsecure=0&sni=docs.plumstatic.com#PenVPN7757830
 vless://76186f1e-3062-4a2b-98c2-fab3c61a9511@91.224.86.107:9830?mode=gun&security=reality&encryption=none&pbk=bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU&fp=chrome&type=grpc&serviceName=grpc-tunnel&sni=dl.google.com&sid=aabbccdd#PenVPN7289532
 ss://76186f1e-3062-4a2b-98c2-fab3c61a9511@91.224.86.107:9830?mode=gun&security=reality&encryption=none&pbk=bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU&fp=chrome&type=grpc&serviceName=grpc-tunnel&sni=dl.google.com&sid=aabbccdd#PenVPN7290462
