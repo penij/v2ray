@@ -44,6 +44,7 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJVTlieHF1SzFxMXAzRmM1VkVVeU02YzFUZFl4VjFRNA=
 ss://d6f86ea2-e932-1b5d-aa54-e5203d42c173@168.113.142.137:443?security=reality&encryption=none&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=charts.larchstatic.com&sid=165001f96060b6bd#PenVPN7290264
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJVTlieHF1SzFxMXAzRmM1VkVVeU02YzFUZFl4VjFRNA==@iran.masterteam.ir:1404#PenVPN7620022
 ss://IMBAVPN_ebe820b6_1_1@155.212.190.83:443?security=reality&encryption=none&pbk=bdfd_LB5pYNEg8uYGOikTbAiGnRcvdla0EG5jr99gR0&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&spx=%2FTRwCijNnVTcT8OH&type=tcp&flow=xtls-rprx-vision&sni=amd.com&sid=02#PenVPN7288862
+vless://32949baa-dd13-41e0-bd3e-63f42432f5d9@46.8.210.128:443?alpn=h2&encryption=none&fp=qq&mode=gun&security=tls&serviceName=6abab4e36397&sni=app.fan-video.study&type=grpc#PenVPN7832991
 ss://4c687ae5-3a56-4269-950c-ea7306db566d@195.137.226.32:443?mode=auto&security=tls&encryption=none&insecure=0&host=nevra.netvia.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=nevra.netvia.ir#PenVPN7558706
 vless://IMBAVPN_ebe820b6_1_1@155.212.190.83:443?security=reality&encryption=none&pbk=bdfd_LB5pYNEg8uYGOikTbAiGnRcvdla0EG5jr99gR0&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&spx=%2FTRwCijNnVTcT8OH&type=tcp&flow=xtls-rprx-vision&sni=amd.com&sid=02#PenVPN7288861
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.85:443?security=reality&sni=5d0319t.nl7.h1clayd.click&type=tcp&fp=firefox&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f#PenVPN7822802
@@ -55,6 +56,7 @@ vless://f96880ee-2505-435e-3e41-1330f92c53bc@s4.zynetraq.ir:2087?pcs=fe38fcfdbd4
 vless://8b650352-292e-436d-a2b1-1795d293e7bb@Saiko.pastilles.site:195?encryption=mlkem768x25519plus.native.0rtt.V9g_e7T29CoYwWZCNzsyo7JO4NLQxi77CqMlOQjW5Fc&security=none&type=tcp#PenVPN7253862
 ss://76186f1e-3062-4a2b-98c2-fab3c61a9511@91.224.86.107:9830?mode=gun&security=reality&encryption=none&pbk=bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU&fp=chrome&type=grpc&serviceName=grpc-tunnel&sni=dl.google.com&sid=aabbccdd#PenVPN7290462
 trojan://5GLNLmNZFM@159.194.246.98:8443?security=tls&alpn=h2&insecure=0&headerType=none&fp=ios&type=tcp&allowInsecure=0&sni=159.194.246.98#PenVPN7499388
+vless://624a583a-0d4a-41ce-aceb-47be4cfbd7d8@84.23.52.100:14443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=G5cT5eTWB3XGD_oeV_dG8L5EK8TByckAVAvw4LpLSwA&security=reality&sid=1b90bb2fac726370&sni=84.23.52.100&type=raw#PenVPN7832999
 ss://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.85:443?security=reality&sni=5d0319t.nl7.h1clayd.click&type=tcp&fp=firefox&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f#PenVPN7822803
 ss://44674be3-f15e-4be9-9f87-4e9b3ded106f@144.31.217.217:443?mode=gun&security=reality&encryption=none&pbk=0i_3nil6CswXhfaGCDcvTnpazWsXt6g3odPoMnIbcRs&fp=randomized&spx=%2Fv%2F7zpgaxfzqzed6&type=grpc&serviceName=e5a7bdb1f8ee&sni=neaf2fd.meshstatic.uk&sid=963e48fffa28d49f#PenVPN7770656
 vless://76186f1e-3062-4a2b-98c2-fab3c61a9511@91.224.86.107:9830?mode=gun&security=reality&encryption=none&pbk=bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU&fp=chrome&type=grpc&serviceName=grpc-tunnel&sni=dl.google.com&sid=aabbccdd#PenVPN7289532
@@ -96,5 +98,3 @@ vless://00472fdf-bec3-4630-8c95-12fe229a6d8a@188.245.244.197:8443?security=reali
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphVzRLdkdkb1M4bGR0bVJDUzU4aUhn@p1tun2.greewebservices.ir:2060#PenVPN7499019
 ss://YWVzLTEyOC1nY206UkE4R1JBV3ZObGRJeXMrQ21EbHVoRWRTWktTRmswSVE@62.210.101.101:19329#PenVPN7498763
 ss://bb6ce925-d8ca-4e5b-b6cd-deee7d661fc2@62.182.195.45:8378?security=none&path=%2Fupd&mode=stream-up&encryption=mlkem768x25519plus.native.0rtt.Cr5G5PERCI4Y0TC_zr5C5nlVNUrt-gMLUtI7o-P6XU8&type=xhttp#PenVPN7788896
-ss://64aad118-14c5-4491-a8c7-3e3a59e6df3b@ff05a44a5f66bea1.5g6.ir:8012?security=&encryption=mlkem768x25519plus.native.0rtt.cjNsKS-ph3cn4zvevL7UCxmBgPo0nLKCotefOecfwys&headerType=none&type=tcp#PenVPN7588206
-vless://dd2525ab-e5b7-58c4-a9b4-511100000000@tether.dev:443?security=tls&type=ws&path=/sync&host=xtdp.akaram-5624-cba.workers.dev&sni=xtdp.akaram-5624-cba.workers.dev&fp=chrome#PenVPN7557482
