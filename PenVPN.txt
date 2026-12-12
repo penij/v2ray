@@ -8,6 +8,7 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowU2g5VU5xYnZWMlNDRGwyTF8teFlyV3ExRldfQjRrTA@
 ss://38dd06a1-e1cb-492b-bb87-218ce05d0d67@185.143.233.5:80?path=%2F&security=&encryption=none&host=fox-a9e04bb07a-test.apps.ir-central1.arvancaas.ir&type=ws#PenVPN7833990
 vless://38dd06a1-e1cb-492b-bb87-218ce05d0d67@185.143.233.5:80?path=%2F&security=&encryption=none&host=fox-a9e04bb07a-test.apps.ir-central1.arvancaas.ir&type=ws#PenVPN7833054
 ss://443f76d7-b21d-4d32-a429-7a78866246a6@snapp.ir:2083?alpn=http%2F1.1&encryption=none&fp=chrome&host=ws.amiranvpn.shop&path=%2Fhelpai&security=tls&sni=&type=ws#PenVPN7070249
+vless://a0a71d49-ef54-466a-8a94-af824aafd5cf@anten.ir:443?path=/ws2095&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=de3.suraneoay.ir&type=ws&allowInsecure=0&sni=de3.suraneoay.ir#PenVPN7884081
 vless://8b650352-292e-436d-a2b1-1795d293e7bb@Saiko.pastilles.site:195?encryption=mlkem768x25519plus.native.0rtt.V9g_e7T29CoYwWZCNzsyo7JO4NLQxi77CqMlOQjW5Fc&security=none&type=tcp#PenVPN7253862
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMmFfTlNPTmVWT2llX1h3SXY2bk5zNWFacnFGcEdnTQ@netherlandemg.zeromusix.top:6464?#PenVPN7289759
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJVTlieHF1SzFxMXAzRmM1VkVVeU02YzFUZFl4VjFRNA==@iran.masterteam.ir:1405#PenVPN7751891
@@ -27,4 +28,3 @@ vmess://eyJhZGQiOiIxOTkuMTgxLjE5Ny4xIiwiYWlkIjowLCJob3N0IjoiZ3VhbndhbmcuYXdzbm8u
 vless://d042a74a-c305-4eec-a89f-39a348022c92@208.103.161.5:443?encryption=none&fp=chrome&host=dry-butterfly-8eb9.tmpgnacio83.workers.dev&path=%2F&security=tls&sni=dry-butterfly-8eb9.tmpgnacio83.workers.dev&type=ws#PenVPN7289579
 ss://50414e45-4c5f-5a45-5553-2f2dd630eb13@45.131.209.239:2052?path=/stream/PANEL_ZEUS/2f2dd630eb13&security=none&encryption=none&host=49zbw8e1u7ps.samanlolom3.workers.dev&type=ws#PenVPN7070280
 trojan://Aimer@167.68.4.199:2053?ed=2560&eh=Sec-WebSocket-Protocol&host=epge.muarua.filegear-sg.me&path=%2F%3Fproxyip%3Dts.hpc.tw&sni=epge.muarua.filegear-sg.me&type=ws#PenVPN7834172
-vless://48198295-b7ba-4b5c-8d85-085d55a6c869@103.169.142.136:443?security=tls&sni=xin667.ylks.link&type=ws&path=%2Fblue#PenVPN599284
