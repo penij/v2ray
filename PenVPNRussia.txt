@@ -7,6 +7,8 @@ vless://d715256a-732e-4a96-bbcc-cf808040a11e@202.181.148.76:443?security=reality
 ss://e249a4d4-4264-4298-9a96-12a7a501db6a@85.192.30.250:4443?security=reality&encryption=none&pbk=uES_htUBRFzSSCbHU2Bxk5D3mtQmKfSKhD8pmzZmRxc&headerType=none&fp=qq&type=tcp&sni=max.ru#PenVPN7740229
 vless://2412bd96-925b-43f2-81d1-0ed4f0793699@79.137.192.2:443?security=reality&encryption=none&pbk=zcA1E7_aUxhHP1B4po52NeviW16smzEqcyb2qiQYaTc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.cloudflare.steamstatic.com#PenVPN793336
 ss://IMBAVPN_ebe820b6_1_1@155.212.190.83:443?security=reality&encryption=none&pbk=bdfd_LB5pYNEg8uYGOikTbAiGnRcvdla0EG5jr99gR0&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&spx=%2FTRwCijNnVTcT8OH&type=tcp&flow=xtls-rprx-vision&sni=amd.com&sid=02#PenVPN7288862
+vless://32949baa-dd13-41e0-bd3e-63f42432f5d9@46.8.210.128:443?alpn=h2&encryption=none&fp=qq&mode=gun&security=tls&serviceName=6abab4e36397&sni=app.fan-video.study&type=grpc#PenVPN7832991
+vless://624a583a-0d4a-41ce-aceb-47be4cfbd7d8@84.23.52.100:14443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=G5cT5eTWB3XGD_oeV_dG8L5EK8TByckAVAvw4LpLSwA&security=reality&sid=1b90bb2fac726370&sni=84.23.52.100&type=raw#PenVPN7832999
 vless://d6f86ea2-e932-1b5d-aa54-e5203d42c173@168.113.142.137:443?security=reality&encryption=none&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=charts.larchstatic.com&sid=165001f96060b6bd#PenVPN7289397
 vless://443f76d7-b21d-4d32-a429-7a78866246a6@snapp.ir:2083?alpn=http%2F1.1&encryption=none&fp=chrome&host=ws.amiranvpn.shop&path=%2Fhelpai&security=tls&sni=&type=ws#PenVPN7070055
 ss://443f76d7-b21d-4d32-a429-7a78866246a6@tapsi.ir:2087?path=%2Fregergrtcesr&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=ws.amiranvpn.shop&fp=chrome&type=ws&allowInsecure=0&sni=ws.amiranvpn.shop#PenVPN7499054
@@ -26,5 +28,3 @@ vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@162.159.152.118:2083?path=/&securit
 ss://443f76d7-b21d-4d32-a429-7a78866246a6@blubank.ir:443?path=%2Fregergrtcesr&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=ws.amiranvpn.shop&fp=chrome&type=ws&allowInsecure=0&sni=ws.amiranvpn.shop#PenVPN7499055
 vless://48198295-b7ba-4b5c-8d85-085d55a6c869@103.169.142.136:443?security=tls&sni=xin667.ylks.link&type=ws&path=%2Fblue#PenVPN599284
 ss://50414e45-4c5f-5a45-5553-cb1761775307@45.131.210.163:443?path=%2Fstream%2FPANEL_ZEUS%2Fcb1761775307%2Floc-0&security=tls&host=dyzi5veguhzs.y09920213769.workers.dev&type=ws&fp=unsafe&sni=dyzi5veguhzs.y09920213769.workers.dev#PenVPN6895545
-ss://80e8d575-4dff-4548-9baf-c004c4208cc7@86.38.214.24:443?security=tls&sni=de2ocean.mohamadphp.ir&type=grpc&serviceName=vless-grpc#PenVPN656342
-ss://a13df940-020c-465f-bc89-ee5279b5cd6a@154.92.9.30:2083?security=tls&sni=hkh.ylks.xyz&type=ws&path=%2Fyoutube-%E7%94%B1%E9%9B%B6%E9%96%8B%E5%A7%8B#PenVPN299792
