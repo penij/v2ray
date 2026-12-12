@@ -7,6 +7,7 @@ ss://eaeb9077-b90c-45e3-a52c-da847f5f86d7@v5p.sabermusic.ir:443?security=tls&alp
 ss://962facd5-7cc7-4882-8dc4-f5e329b38d32@mc.shirotanaadoshi.ir:443?path=%2Fws8080&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=mulone.suraneoay.ir&type=ws&allowInsecure=0&sni=mulone.suraneoay.ir#PenVPN7411368
 vless://962facd5-7cc7-4882-8dc4-f5e329b38d32@mc.shirotanaadoshi.ir:443?path=%2Fws8080&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=mulone.suraneoay.ir&type=ws&allowInsecure=0&sni=mulone.suraneoay.ir#PenVPN7411367
 ss://38dd06a1-e1cb-492b-bb87-218ce05d0d67@185.143.233.5:80?path=%2F&security=&encryption=none&host=fox-a9e04bb07a-test.apps.ir-central1.arvancaas.ir&type=ws#PenVPN7833990
+ss://a0a71d49-ef54-466a-8a94-af824aafd5cf@anten.ir:443?path=/ws2095&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=de3.suraneoay.ir&type=ws&allowInsecure=0&sni=de3.suraneoay.ir#PenVPN7884281
 ss://443f76d7-b21d-4d32-a429-7a78866246a6@snapp.ir:2083?alpn=http%2F1.1&encryption=none&fp=chrome&host=ws.amiranvpn.shop&path=%2Fhelpai&security=tls&sni=&type=ws#PenVPN7070249
 vless://38dd06a1-e1cb-492b-bb87-218ce05d0d67@185.143.233.5:80?path=%2F&security=&encryption=none&host=fox-a9e04bb07a-test.apps.ir-central1.arvancaas.ir&type=ws#PenVPN7833054
 vless://a0a71d49-ef54-466a-8a94-af824aafd5cf@anten.ir:443?path=/ws2095&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=de3.suraneoay.ir&type=ws&allowInsecure=0&sni=de3.suraneoay.ir#PenVPN7884081
@@ -27,4 +28,3 @@ ss://50414e45-4c5f-5a45-5553-2f2dd630eb13@45.131.209.239:2052?path=/stream/PANEL
 trojan://Aimer@167.68.4.199:2053?ed=2560&eh=Sec-WebSocket-Protocol&host=epge.muarua.filegear-sg.me&path=%2F%3Fproxyip%3Dts.hpc.tw&sni=epge.muarua.filegear-sg.me&type=ws#PenVPN7834172
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJVTlieHF1SzFxMXAzRmM1VkVVeU02YzFUZFl4VjFRNA==@iran.masterteam.ir:1404#PenVPN7620022
 ss://d042a74a-c305-4eec-a89f-39a348022c92@208.103.161.5:443?encryption=none&fp=chrome&host=dry-butterfly-8eb9.tmpgnacio83.workers.dev&path=%2F&security=tls&sni=dry-butterfly-8eb9.tmpgnacio83.workers.dev&type=ws#PenVPN7290509
-trojan://humanity@141.193.213.172:443?path=%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&ech=ip.gs%2Budp%3A%2F%2F8.8.8.8&type=ws&allowInsecure=0&sni=www.calmlunch.com#PenVPN7499375
