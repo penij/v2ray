@@ -16,6 +16,7 @@ vless://2412bd96-925b-43f2-81d1-0ed4f0793699@79.137.192.2:443?security=reality&e
 ss://IMBAVPN_ebe820b6_1_1@155.212.190.83:443?security=reality&encryption=none&pbk=bdfd_LB5pYNEg8uYGOikTbAiGnRcvdla0EG5jr99gR0&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&spx=%2FTRwCijNnVTcT8OH&type=tcp&flow=xtls-rprx-vision&sni=amd.com&sid=02#PenVPN7288862
 vless://32949baa-dd13-41e0-bd3e-63f42432f5d9@46.8.210.128:443?alpn=h2&encryption=none&fp=qq&mode=gun&security=tls&serviceName=6abab4e36397&sni=app.fan-video.study&type=grpc#PenVPN7832991
 ss://32949baa-dd13-41e0-bd3e-63f42432f5d9@46.8.210.128:443?alpn=h2&encryption=none&fp=qq&mode=gun&security=tls&serviceName=6abab4e36397&sni=app.fan-video.study&type=grpc#PenVPN7833846
+ss://50fbb551-35ec-4045-ac3e-ab48f252782d@client.mediatech-files.online:444?path=%2Fapi%2Fv1%2Fstream%2Ffhj3773da&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=client.mediatech-files.online#PenVPN8135924
 vless://2cd5f052-6455-4153-b7d3-0545184dc64c@201.24.49.69:4100?encryption=none&path=%2Fv1&security=none&type=ws#PenVPN7833038
 ss://d6f86ea2-e932-1b5d-aa54-e5203d42c173@168.113.142.137:443?security=reality&encryption=none&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=charts.larchstatic.com&sid=165001f96060b6bd#PenVPN7290264
 vless://33965d4f-f9bd-4437-8867-ed705b435518@201.24.49.53:4100?type=ws&security=none&path=/v1#PenVPN7833047
@@ -27,4 +28,3 @@ ss://d715256a-732e-4a96-bbcc-cf808040a11e@202.181.148.76:443?security=reality&en
 vless://624a583a-0d4a-41ce-aceb-47be4cfbd7d8@84.23.52.100:14443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=G5cT5eTWB3XGD_oeV_dG8L5EK8TByckAVAvw4LpLSwA&security=reality&sid=1b90bb2fac726370&sni=84.23.52.100&type=raw#PenVPN7832999
 vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?type=xhttp&security=tls&path=/api/v2/nl-xhttp/&sni=ru-nltw1.wemakecode.ru&fp=chrome#PenVPN7849950
 vless://ccfeb51c-4d82-498c-a35a-d5681e2e17ef@212.115.55.88:8443?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&serviceName=vless-grpc-reality&allowInsecure=0&sni=lesnoy-cherdak.duckdns.org#PenVPN7884177
-ss://33965d4f-f9bd-4437-8867-ed705b435518@201.24.49.53:4100?type=ws&security=none&path=/v1#PenVPN7833983
