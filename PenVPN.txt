@@ -21,8 +21,8 @@ ss://962facd5-7cc7-4882-8dc4-f5e329b38d32@mc.shirotanaadoshi.ir:443?path=%2Fws80
 vless://a0a71d49-ef54-466a-8a94-af824aafd5cf@anten.ir:443?path=/ws2095&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=de3.suraneoay.ir&type=ws&allowInsecure=0&sni=de3.suraneoay.ir#PenVPN7884081
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmbE4wMDNVVDZZSlpKZHhka3ZNS0U1WXRBY2VsaDliRQ@37.152.175.109:11842#PenVPN7359863
 ss://YWVzLTI1Ni1nY206aXN4M3Z5ZThodXAzaXhlZw@tun.sajjadat7.ir:1377#PenVPN8623079
-ss://3bbc8a66-da16-4118-8280-091a9477e7bc@ser4.plasmoon.ir:2070?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=tun2.plasmoon.ir#PenVPN8250218
 ss://51daeb39-bbe3-47e0-98c9-0c2f9d45f9cb@beta.altheora.ir:33568?security=reality&encryption=mlkem768x25519plus.native.0rtt.fIzvGpoBRDYeb3sfj0cirdUbQLB51FJyO2BGnwhFbCM&pbk=wFi-Pb4HQp1yClv7T0rl50lcywB5WBu9qU8YEUA7ZHI&headerType=none&fp=chrome&type=tcp&sni=aparat.com&sid=913ba29b511713ad#PenVPN8589384
+vless://14b59caf-a196-4ec2-8c70-c7b388062f5b@45.131.211.136:443?path=%2Frdfgtws&security=tls&encryption=none&insecure=0&host=vangoghhh.info&type=ws&allowInsecure=0&sni=vangoghhh.info#PenVPN8912317
 ss://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?path=%2F&security=tls&encryption=none&insecure=0&host=matrix.phonicsindia.mobi&fp=chrome&type=ws&allowInsecure=0&sni=matrix.phonicsindia.mobi#PenVPN7290246
 vless://51daeb39-bbe3-47e0-98c9-0c2f9d45f9cb@beta.altheora.ir:33568?security=reality&encryption=mlkem768x25519plus.native.0rtt.fIzvGpoBRDYeb3sfj0cirdUbQLB51FJyO2BGnwhFbCM&pbk=wFi-Pb4HQp1yClv7T0rl50lcywB5WBu9qU8YEUA7ZHI&headerType=none&fp=chrome&type=tcp&sni=aparat.com&sid=913ba29b511713ad#PenVPN8589383
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpobGttTVF1X0dGSjRIdUloVzJrempObGt0UUJRdFpZQg@1.1.1.1:1080#PenVPN7904924
