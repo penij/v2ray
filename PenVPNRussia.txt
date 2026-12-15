@@ -25,6 +25,6 @@ ss://6b45f166-225a-4b96-8d6b-a33fcabfb54f@177.1.183.158:443?security=tls&sni=fie
 ss://6b45f166-225a-4b96-8d6b-a33fcabfb54f@fieldnotes.invisiblepath.beauty:443?type=grpc&security=tls&fp=firefox&sni=fieldnotes.invisiblepath.beauty&mode=gun&serviceName=glush.pl.wifi.v1#PenVPN8878405
 vless://6b45f166-225a-4b96-8d6b-a33fcabfb54f@177.1.183.158:443?security=tls&sni=fieldnotes.invisiblepath.beauty&alpn=h2&fp=firefox&type=grpc&serviceName=glush.pl.wifi.v1#PenVPN8742765
 ss://37af0181-5598-4aad-a040-d926bcb65757@46.243.234.101:445?security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=chrome&type=grpc&serviceName=grpc&sni=passport.yandex.ru#PenVPN8253628
+ss://fe46a700-2331-4940-9b05-21c9d5ae87b1@185.147.26.19:18581?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&sid=89e0494514ec&sni=at.chick-chirik.com#PenVPN8949698
 ss://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?security=tls&sni=multilocation.voskvpn.ru&alpn=h2&fp=firefox&type=grpc&serviceName=vosk-grpc#PenVPN8643806
 vless://6b45f166-225a-4b96-8d6b-a33fcabfb54f@fieldnotes.invisiblepath.beauty:443?type=grpc&security=tls&fp=firefox&sni=fieldnotes.invisiblepath.beauty&mode=gun&serviceName=glush.pl.wifi.v1#PenVPN8878404
-ss://2500e602-671c-4654-a602-c518b7282167@104.19.173.68:8080?security=none&encryption=none&host=2639w-throbbing-band-3840.xphnn6jp.workers.dev&type=ws#PenVPN8020798
