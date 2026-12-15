@@ -9,7 +9,6 @@ ss://188f83ee-2c07-410e-b4fa-186cd4e85c19@37.228.117.66:443?flow=xtls-rprx-visio
 ss://ef2dddef-631b-4c3d-94db-71f69465e674@89.223.7.251:2053?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=zainb9IJdm06lF0R_iXm7jJS-d93UI3NSO8xHbhrCiE&security=reality&sid=2cba5882b6a81b07&sni=strm.yandex.net&type=tcp#PenVPN8881206
 vless://ef2dddef-631b-4c3d-94db-71f69465e674@89.223.7.251:2053?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=zainb9IJdm06lF0R_iXm7jJS-d93UI3NSO8xHbhrCiE&security=reality&sid=2cba5882b6a81b07&sni=strm.yandex.net&type=tcp#PenVPN8881205
 ss://714e1212-6707-471e-9f40-2fbd3d8d3b4b@201.24.49.233:4100?encryption=none&type=ws&security=none&path=%2Fv1&host=live.ok.ru#PenVPN7290451
-ss://6b45f166-225a-4b96-8d6b-a33fcabfb54f@177.1.183.158:443?security=tls&sni=fieldnotes.invisiblepath.beauty&alpn=h2&fp=firefox&type=grpc&serviceName=glush.pl.wifi.v1#PenVPN8742773
 ss://6b45f166-225a-4b96-8d6b-a33fcabfb54f@fieldnotes.invisiblepath.beauty:443?type=grpc&security=tls&fp=firefox&sni=fieldnotes.invisiblepath.beauty&mode=gun&serviceName=glush.pl.wifi.v1#PenVPN8878405
 ss://f7b106e5-16d8-43e7-99c4-1a36f53a67dd@168.113.142.147:2443?encryption=none&type=xhttp&security=reality&sni=m2.mincreaft.com&fp=firefox&pbk=CyYVfyGKVDNDlRvXNYS_vzzT_DBOqrQllOaPXmNWMgI&sid=0cadd9592aeca56b&host=168.113.142.147&path=/connect/30874eced62ede62&mode=auto#PenVPN8952908
 ss://ce937451-35cb-43a5-b8e3-403a5e31b2ca@202.181.148.129:443?security=reality&encryption=none&pbk=QqeVLZKELDC0EDOhDI3raAd6prcb7VJA_ktfsoLsvzQ&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.yandex.ru&sid=b56486244506db77#PenVPN7499090
@@ -28,3 +27,4 @@ vless://c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e@185.229.9.177:49094?encryption=none
 ss://7e3b4184-f063-4625-8686-9f7ff82818b5@185.147.26.190:31569?security=reality&encryption=none&pbk=6E5mOchF1kE3xeVVZmdJhmOG1K6zlrovSCvJKmCUxzY&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=bg.chick-chirik.com&sid=67ce41457763df90#PenVPN8636795
 ss://ed809ef1-338d-4355-b9e8-2de0e522202f@104.18.139.67:2095?encryption=none&type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir&path=/&packetEncoding=xudp#PenVPN8952517
 vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.18.139.67:2095?encryption=none&type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir&path=/&packetEncoding=xudp#PenVPN8951191
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.43:2083?path=%2F&security=tls&encryption=none&insecure=0&host=site.check-looks.space&type=ws&allowInsecure=0&sni=site.check-looks.space#PenVPN8951819
