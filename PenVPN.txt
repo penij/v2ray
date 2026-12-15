@@ -1,11 +1,11 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMmFfTlNPTmVWT2llX1h3SXY2bk5zNWFacnFGcEdnTQ@89.47.201.124:6464#PenVPN8494389
 ss://eaeb9077-b90c-45e3-a52c-da847f5f86d7@v5p.sabermusic.ir:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0#PenVPN7838905
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMmFfTlNPTmVWT2llX1h3SXY2bk5zNWFacnFGcEdnTQ@89.47.201.124:6464#PenVPN8494389
+vless://962facd5-7cc7-4882-8dc4-f5e329b38d32@mc.shirotanaadoshi.ir:443?path=%2Fws8080&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=mulone.suraneoay.ir&type=ws&allowInsecure=0&sni=mulone.suraneoay.ir#PenVPN7411367
 ss://962facd5-7cc7-4882-8dc4-f5e329b38d32@mc.shirotanaadoshi.ir:443?path=%2Fws8080&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=mulone.suraneoay.ir&type=ws&allowInsecure=0&sni=mulone.suraneoay.ir#PenVPN7411368
 vless://38dd06a1-e1cb-492b-bb87-218ce05d0d67@185.143.233.5:80?path=%2F&security=&encryption=none&host=fox-a9e04bb07a-test.apps.ir-central1.arvancaas.ir&type=ws#PenVPN7833054
 vless://d1c44dee-3a4c-47eb-bfd0-bc5a15ac7d5f@arvancloud.ir:2095?encryption=none&security=none&type=ws&host=dashboard.hamrahconff.ir&path=%2Fpgcfws-r4#PenVPN600895
 vless://443f76d7-b21d-4d32-a429-7a78866246a6@snapp.ir:2083?alpn=http%2F1.1&encryption=none&fp=chrome&host=ws.amiranvpn.shop&path=%2Fhelpai&security=tls&sni=&type=ws#PenVPN7070055
 ss://d1c44dee-3a4c-47eb-bfd0-bc5a15ac7d5f@arvancloud.ir:2095?encryption=none&security=none&type=ws&host=dashboard.hamrahconff.ir&path=%2Fpgcfws-r4#PenVPN600896
-vless://962facd5-7cc7-4882-8dc4-f5e329b38d32@mc.shirotanaadoshi.ir:443?path=%2Fws8080&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=mulone.suraneoay.ir&type=ws&allowInsecure=0&sni=mulone.suraneoay.ir#PenVPN7411367
 vless://a0a71d49-ef54-466a-8a94-af824aafd5cf@anten.ir:443?path=/ws2095&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=de3.suraneoay.ir&type=ws&allowInsecure=0&sni=de3.suraneoay.ir#PenVPN7884081
 ss://38dd06a1-e1cb-492b-bb87-218ce05d0d67@185.143.233.5:80?path=%2F&security=&encryption=none&host=fox-a9e04bb07a-test.apps.ir-central1.arvancaas.ir&type=ws#PenVPN7833990
 ss://443f76d7-b21d-4d32-a429-7a78866246a6@tapsi.ir:2087?path=%2Fregergrtcesr&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=ws.amiranvpn.shop&fp=chrome&type=ws&allowInsecure=0&sni=ws.amiranvpn.shop#PenVPN7499054
@@ -23,7 +23,7 @@ ss://b4593c79-df0e-4a00-b270-1651f3e854ed@xe48ff49356e1.didpadaz.ir:34443?encryp
 vless://b4593c79-df0e-4a00-b270-1651f3e854ed@xe48ff49356e1.didpadaz.ir:34443?encryption=none&security=reality&type=tcp&headerType=none&sni=www.apple.com&fp=chrome&pbk=A-WcezAbYc6GrL7gqM9Kg89OAgLBp2nxC_wrpenGlDg&sid=b7e45d3a65bfc319#PenVPN8949690
 trojan://humanity@141.193.213.172:443?path=%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&ech=ip.gs%2Budp%3A%2F%2F8.8.8.8&type=ws&allowInsecure=0&sni=www.calmlunch.com#PenVPN7499375
 vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.16.62.25:2095?encryption=none&type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir&path=/&packetEncoding=xudp#PenVPN8951468
-vless://deb702c8-f697-4795-941e-88de2beb01a1@zirak.rojtan.org:8443?path=%2Fava%3Djin1%268443&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=jin1.rojtan.org&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=jin1.rojtan.org#PenVPN8912474
+ss://2500e602-671c-4654-a602-c518b7282167@104.19.173.68:8080?security=none&encryption=none&host=2639w-throbbing-band-3840.xphnn6jp.workers.dev&type=ws#PenVPN8020798
 vless://2f9c84f8-0b0d-00ff-a40b-9f14a6fae12d@play.rivenbrook.com:25565?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g&host=chatgpt.com&headerType=http&type=tcp#PenVPN8943854
 ss://2f9c84f8-0b0d-00ff-a40b-9f14a6fae12d@play.rivenbrook.com:25565?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g&host=chatgpt.com&headerType=http&type=tcp#PenVPN8943855
 ss://ed809ef1-338d-4355-b9e8-2de0e522202f@104.16.62.25:2095?encryption=none&type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir&path=/&packetEncoding=xudp#PenVPN8952880
