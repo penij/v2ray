@@ -27,4 +27,4 @@ vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@37.228.117.66:443?flow=xtls-rprx-vi
 ss://37af0181-5598-4aad-a040-d926bcb65757@46.243.234.101:445?security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=chrome&type=grpc&serviceName=grpc&sni=passport.yandex.ru#PenVPN8253628
 ss://fe46a700-2331-4940-9b05-21c9d5ae87b1@185.147.26.19:18581?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&sid=89e0494514ec&sni=at.chick-chirik.com#PenVPN8949698
 ss://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?security=tls&sni=multilocation.voskvpn.ru&alpn=h2&fp=firefox&type=grpc&serviceName=vosk-grpc#PenVPN8643806
-vless://6b45f166-225a-4b96-8d6b-a33fcabfb54f@fieldnotes.invisiblepath.beauty:443?type=grpc&security=tls&fp=firefox&sni=fieldnotes.invisiblepath.beauty&mode=gun&serviceName=glush.pl.wifi.v1#PenVPN8878404
+vless://f7b106e5-16d8-43e7-99c4-1a36f53a67dd@168.113.142.147:2443?encryption=none&type=xhttp&security=reality&sni=m2.mincreaft.com&fp=firefox&pbk=CyYVfyGKVDNDlRvXNYS_vzzT_DBOqrQllOaPXmNWMgI&sid=0cadd9592aeca56b&host=168.113.142.147&path=/connect/30874eced62ede62&mode=auto#PenVPN8951488
