@@ -1,7 +1,6 @@
 ss://38dd06a1-e1cb-492b-bb87-218ce05d0d67@185.143.233.5:80?path=%2F&security=&encryption=none&host=fox-a9e04bb07a-test.apps.ir-central1.arvancaas.ir&type=ws#PenVPN7833990
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMmFfTlNPTmVWT2llX1h3SXY2bk5zNWFacnFGcEdnTQ@89.47.201.124:6464#PenVPN8494389
 vless://443f76d7-b21d-4d32-a429-7a78866246a6@snapp.ir:2083?alpn=http%2F1.1&encryption=none&fp=chrome&host=ws.amiranvpn.shop&path=%2Fhelpai&security=tls&sni=&type=ws#PenVPN7070055
-ss://eaeb9077-b90c-45e3-a52c-da847f5f86d7@v5p.sabermusic.ir:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0#PenVPN7838905
 vless://38dd06a1-e1cb-492b-bb87-218ce05d0d67@185.143.233.5:80?path=%2F&security=&encryption=none&host=fox-a9e04bb07a-test.apps.ir-central1.arvancaas.ir&type=ws#PenVPN7833054
 ss://d1c44dee-3a4c-47eb-bfd0-bc5a15ac7d5f@arvancloud.ir:2095?encryption=none&security=none&type=ws&host=dashboard.hamrahconff.ir&path=%2Fpgcfws-r4#PenVPN600896
 ss://a0a71d49-ef54-466a-8a94-af824aafd5cf@anten.ir:443?path=/ws2095&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=de3.suraneoay.ir&type=ws&allowInsecure=0&sni=de3.suraneoay.ir#PenVPN7884281
@@ -16,6 +15,7 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMTRjOTgzNTMyN2E1N2U3ZWYyOGRhMTBhMjBlNWRlZQ@
 vless://ad34b325-9796-4b0b-a32e-bec50534b9b5@VO.XORFUNO.IR:2096?mode=stream-up&path=%2F&security=tls&encryption=none&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Atrue%7D&insecure=0&host=f1.speedovv.shop&fp=chrome&type=xhttp&allowInsecure=0&sni=irsil3.wannexo.ir#PenVPN8633313
 ss://ad34b325-9796-4b0b-a32e-bec50534b9b5@VO.XORFUNO.IR:2096?mode=stream-up&path=%2F&security=tls&encryption=none&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Atrue%7D&insecure=0&host=f1.speedovv.shop&fp=chrome&type=xhttp&allowInsecure=0&sni=irsil3.wannexo.ir#PenVPN8633322
 vmess://eyJhZGQiOiI3Ny4xMDQuOTUuMjQxIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjFlZThlODRiLTMyODItNGE3NC1iODkzLWUwODE2OTc0OWQzOSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiODQ0MyIsInBzIjoiUGVuVlBOODY0MjQ0MCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
+ss://eaeb9077-b90c-45e3-a52c-da847f5f86d7@v5p.sabermusic.ir:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0#PenVPN7838905
 ss://443f76d7-b21d-4d32-a429-7a78866246a6@snapp.ir:2083?alpn=http%2F1.1&encryption=none&fp=chrome&host=ws.amiranvpn.shop&path=%2Fhelpai&security=tls&sni=&type=ws#PenVPN7070249
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmbE4wMDNVVDZZSlpKZHhka3ZNS0U1WXRBY2VsaDliRQ@37.152.175.109:11842#PenVPN7359863
 ss://YWVzLTI1Ni1nY206aXN4M3Z5ZThodXAzaXhlZw@tun.sajjadat7.ir:1377#PenVPN8623079
@@ -25,6 +25,6 @@ ss://b4593c79-df0e-4a00-b270-1651f3e854ed@xe48ff49356e1.didpadaz.ir:34443?encryp
 vless://b4593c79-df0e-4a00-b270-1651f3e854ed@xe48ff49356e1.didpadaz.ir:34443?encryption=none&security=reality&type=tcp&headerType=none&sni=www.apple.com&fp=chrome&pbk=A-WcezAbYc6GrL7gqM9Kg89OAgLBp2nxC_wrpenGlDg&sid=b7e45d3a65bfc319#PenVPN8949690
 ss://51daeb39-bbe3-47e0-98c9-0c2f9d45f9cb@beta.altheora.ir:33568?security=reality&encryption=mlkem768x25519plus.native.0rtt.fIzvGpoBRDYeb3sfj0cirdUbQLB51FJyO2BGnwhFbCM&pbk=wFi-Pb4HQp1yClv7T0rl50lcywB5WBu9qU8YEUA7ZHI&headerType=none&fp=chrome&type=tcp&sni=aparat.com&sid=913ba29b511713ad#PenVPN8589384
 ss://80e8d575-4dff-4548-9baf-c004c4208cc7@86.38.214.24:443?security=tls&sni=de2ocean.mohamadphp.ir&type=grpc&serviceName=vless-grpc#PenVPN656342
+vless://14b59caf-a196-4ec2-8c70-c7b388062f5b@45.131.211.136:443?path=%2Frdfgtws&security=tls&encryption=none&insecure=0&host=vangoghhh.info&type=ws&allowInsecure=0&sni=vangoghhh.info#PenVPN8912317
 vless://51daeb39-bbe3-47e0-98c9-0c2f9d45f9cb@beta.altheora.ir:33568?security=reality&encryption=mlkem768x25519plus.native.0rtt.fIzvGpoBRDYeb3sfj0cirdUbQLB51FJyO2BGnwhFbCM&pbk=wFi-Pb4HQp1yClv7T0rl50lcywB5WBu9qU8YEUA7ZHI&headerType=none&fp=chrome&type=tcp&sni=aparat.com&sid=913ba29b511713ad#PenVPN8589383
 vless://2f9c84f8-0b0d-00ff-a40b-9f14a6fae12d@play.rivenbrook.com:25565?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g&host=chatgpt.com&headerType=http&type=tcp#PenVPN8943854
-ss://2f9c84f8-0b0d-00ff-a40b-9f14a6fae12d@play.rivenbrook.com:25565?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g&host=chatgpt.com&headerType=http&type=tcp#PenVPN8943855
