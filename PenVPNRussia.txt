@@ -1,7 +1,6 @@
 vless://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?security=tls&sni=multilocation.voskvpn.ru&alpn=h2&fp=firefox&type=grpc&serviceName=vosk-grpc#PenVPN8643805
 ss://c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e@185.229.9.177:49094?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=Td6o-BHBTNeIugm0r2RjtHgYFkhbRoInB1VxEQtOjyg&security=reality&sid=c95f&sni=cdn102.lowriderclub.fans&type=raw#PenVPN8948445
 vless://e249a4d4-4264-4298-9a96-12a7a501db6a@85.192.30.250:4443?security=reality&encryption=none&pbk=uES_htUBRFzSSCbHU2Bxk5D3mtQmKfSKhD8pmzZmRxc&headerType=none&fp=qq&type=tcp&sni=max.ru#PenVPN7740228
-ss://ba86b5dd-76c5-4155-be30-dbf0ca09e849@www.skelmoridianservice.com:443?mode=gun&security=reality&encryption=none&pbk=C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4&fp=firefox&type=grpc&serviceName=moktana.net.v1.StreamService&sni=velunatrixes.com&sid=a1b2c3d4e5f6a7b8#PenVPN8342437
 vless://38dd06a1-e1cb-492b-bb87-218ce05d0d67@185.143.233.5:80?path=%2F&security=&encryption=none&host=fox-a9e04bb07a-test.apps.ir-central1.arvancaas.ir&type=ws#PenVPN7833054
 ss://38dd06a1-e1cb-492b-bb87-218ce05d0d67@185.143.233.5:80?path=%2F&security=&encryption=none&host=fox-a9e04bb07a-test.apps.ir-central1.arvancaas.ir&type=ws#PenVPN7833990
 ss://443f76d7-b21d-4d32-a429-7a78866246a6@snapp.ir:2083?alpn=http%2F1.1&encryption=none&fp=chrome&host=ws.amiranvpn.shop&path=%2Fhelpai&security=tls&sni=&type=ws#PenVPN7070249
@@ -13,11 +12,11 @@ ss://714e1212-6707-471e-9f40-2fbd3d8d3b4b@201.24.49.233:4100?encryption=none&typ
 vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@37.228.117.66:443?flow=xtls-rprx-vision&security=reality&sni=city-notes.ru&pbk=ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE&sid=0ce2fa2646efd228&fp=firefox#PenVPN8948439
 vless://7e3b4184-f063-4625-8686-9f7ff82818b5@185.147.26.190:31569?security=reality&encryption=none&pbk=6E5mOchF1kE3xeVVZmdJhmOG1K6zlrovSCvJKmCUxzY&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=bg.chick-chirik.com&sid=67ce41457763df90#PenVPN8636794
 ss://7e3b4184-f063-4625-8686-9f7ff82818b5@185.147.26.19:18568?mode=auto&path=%2Fxh&security=reality&encryption=none&pbk=DZ9WtBLSxRMvAzBMjcaAX9LCQztQkIks4UUQ4gsPtQA&fp=firefox&type=xhttp&sni=eidos.chick-team.ru&sid=975205ed8e68eced#PenVPN8636793
+ss://188f83ee-2c07-410e-b4fa-186cd4e85c19@37.228.117.66:443?flow=xtls-rprx-vision&security=reality&sni=city-notes.ru&pbk=ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE&sid=0ce2fa2646efd228&fp=firefox#PenVPN8948449
 vless://37af0181-5598-4aad-a040-d926bcb65757@46.243.234.101:445?security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=chrome&type=grpc&serviceName=grpc&sni=passport.yandex.ru#PenVPN8253619
 ss://e249a4d4-4264-4298-9a96-12a7a501db6a@85.192.30.250:4443?security=reality&encryption=none&pbk=uES_htUBRFzSSCbHU2Bxk5D3mtQmKfSKhD8pmzZmRxc&headerType=none&fp=qq&type=tcp&sni=max.ru#PenVPN7740229
 ss://ef2dddef-631b-4c3d-94db-71f69465e674@89.223.7.251:2053?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=zainb9IJdm06lF0R_iXm7jJS-d93UI3NSO8xHbhrCiE&security=reality&sid=2cba5882b6a81b07&sni=strm.yandex.net&type=tcp#PenVPN8881206
 vless://7e3b4184-f063-4625-8686-9f7ff82818b5@185.147.26.19:18568?mode=auto&path=%2Fxh&security=reality&encryption=none&pbk=DZ9WtBLSxRMvAzBMjcaAX9LCQztQkIks4UUQ4gsPtQA&fp=firefox&type=xhttp&sni=eidos.chick-team.ru&sid=975205ed8e68eced#PenVPN8636792
-vless://ba86b5dd-76c5-4155-be30-dbf0ca09e849@www.skelmoridianservice.com:443?mode=gun&security=reality&encryption=none&pbk=C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4&fp=firefox&type=grpc&serviceName=moktana.net.v1.StreamService&sni=velunatrixes.com&sid=a1b2c3d4e5f6a7b8#PenVPN8342436
 ss://ce937451-35cb-43a5-b8e3-403a5e31b2ca@202.181.148.129:443?security=reality&encryption=none&pbk=QqeVLZKELDC0EDOhDI3raAd6prcb7VJA_ktfsoLsvzQ&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.yandex.ru&sid=b56486244506db77#PenVPN7499090
 vless://ef2dddef-631b-4c3d-94db-71f69465e674@89.223.7.251:2053?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=zainb9IJdm06lF0R_iXm7jJS-d93UI3NSO8xHbhrCiE&security=reality&sid=2cba5882b6a81b07&sni=strm.yandex.net&type=tcp#PenVPN8881205
 ss://5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84@87.242.127.127:15297?security=tls&sni=it.amplik.net&alpn=h2%2Chttp%2F1.1&fp=firefox&type=grpc&serviceName=grpc&mode=gun#PenVPN8643802
@@ -28,3 +27,4 @@ ss://37af0181-5598-4aad-a040-d926bcb65757@46.243.234.101:445?security=reality&en
 ss://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?security=tls&sni=multilocation.voskvpn.ru&alpn=h2&fp=firefox&type=grpc&serviceName=vosk-grpc#PenVPN8643806
 vless://6b45f166-225a-4b96-8d6b-a33fcabfb54f@fieldnotes.invisiblepath.beauty:443?type=grpc&security=tls&fp=firefox&sni=fieldnotes.invisiblepath.beauty&mode=gun&serviceName=glush.pl.wifi.v1#PenVPN8878404
 ss://2500e602-671c-4654-a602-c518b7282167@104.19.173.68:8080?security=none&encryption=none&host=2639w-throbbing-band-3840.xphnn6jp.workers.dev&type=ws#PenVPN8020798
+vless://5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84@87.242.127.127:15297?security=tls&sni=it.amplik.net&alpn=h2%2Chttp%2F1.1&fp=firefox&type=grpc&serviceName=grpc&mode=gun#PenVPN8643801
