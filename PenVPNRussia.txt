@@ -1,5 +1,7 @@
 vless://379998c5-2a71-4202-9c74-522e0c3c5404@185.147.27.183:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=user-6a917f32.noooo.win&type=tcp#PenVPN7833051
+ss://fe46a700-2331-4940-9b05-21c9d5ae87b1@194.55.245.93:443?flow=xtls-rprx-vision&security=reality&sni=lv-forward-test.chick-chirik.com&fp=firefox&pbk=OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI&sid=14cb261561314187#PenVPN9064075
 vless://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?security=tls&sni=multilocation.voskvpn.ru&alpn=h2&fp=firefox&type=grpc&serviceName=vosk-grpc#PenVPN8643805
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@194.55.245.93:443?flow=xtls-rprx-vision&security=reality&sni=lv-forward-test.chick-chirik.com&fp=firefox&pbk=OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI&sid=14cb261561314187#PenVPN9064074
 ss://714e1212-6707-471e-9f40-2fbd3d8d3b4b@201.24.49.233:4100?encryption=none&type=ws&security=none&path=%2Fv1&host=live.ok.ru#PenVPN7290451
 ss://d715256a-732e-4a96-bbcc-cf808040a11e@202.181.148.76:443?security=reality&encryption=none&pbk=JGKUjcu8BHj4ciJsms_Lro3ZZTAM4gUfq7YreLdPNSU&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.yandex.ru&sid=344dfc08248a9815#PenVPN7181927
 ss://ce937451-35cb-43a5-b8e3-403a5e31b2ca@202.181.148.129:443?security=reality&encryption=none&pbk=QqeVLZKELDC0EDOhDI3raAd6prcb7VJA_ktfsoLsvzQ&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.yandex.ru&sid=b56486244506db77#PenVPN7499090
@@ -26,5 +28,3 @@ ss://ed809ef1-338d-4355-b9e8-2de0e522202f@104.18.139.67:2095?encryption=none&typ
 vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.18.139.67:2095?encryption=none&type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir&path=/&packetEncoding=xudp#PenVPN8951191
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.43:2083?path=%2F&security=tls&encryption=none&insecure=0&host=site.check-looks.space&type=ws&allowInsecure=0&sni=site.check-looks.space#PenVPN8951819
 vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.16.6.70:2095?encryption=none&type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir&path=/&packetEncoding=xudp#PenVPN8951448
-vless://536b3bb6-5c30-4db6-9036-eda873c01767@46.202.30.193:443?Telegram=%40GozargahAzad%2C%40GozargahAzad%2C%40GozargahAzad%2C%40GozargahAzad%2C%40GozargahAzad%2C%40GozargahAzad%2C%40GozargahAzad&fp=firefox&host=worker3.tacemor185.workers.dev&path=%2FPRqCczzbfWhvkKK6&security=tls&sni=worker3.tacemor185.workers.dev&type=ws#PenVPN8912332
-ss://2500e602-671c-4654-a602-c518b7282167@104.19.173.68:8080?security=none&encryption=none&host=2639w-throbbing-band-3840.xphnn6jp.workers.dev&type=ws#PenVPN8020798
