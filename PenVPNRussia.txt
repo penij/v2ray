@@ -14,7 +14,7 @@ ss://d042a74a-c305-4eec-a89f-39a348022c92@208.103.161.5:443?encryption=none&fp=c
 ss://80e8d575-4dff-4548-9baf-c004c4208cc7@86.38.214.24:443?security=tls&sni=de2ocean.mohamadphp.ir&type=grpc&serviceName=vless-grpc#PenVPN656342
 ss://50414e45-4c5f-5a45-5553-3a16f3365f2c@45.194.53.197:443?path=%2Fstream%2FPANEL_ZEUS%2F3a16f3365f2c&security=tls&encryption=none&insecure=0&host=exzomne9uess.ssegfsgvfetgsvbherbsderhsbehwh.workers.dev&type=ws&allowInsecure=0&sni=exzomne9uess.ssegfsgvfetgsvbherbsderhsbehwh.workers.dev#PenVPN9386706
 ss://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@ridge79.nookandladle.xyz:443?encryption=none&type=ws&security=tls&sni=ridge79.nookandladle.xyz&alpn=http/1.1&path=/api/ridge/r79-nl&host=ridge79.nookandladle.xyz&fp=safari#PenVPN9386881
-vless://85acc4cb-b7c1-46db-91f5-d64b781bfac4@185.86.145.83:10667?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FRAR39JkMtmSLC1fsZxLehEittKBpdTlZqj0cf3k4Rc&security=reality&sid=d94d3f6d21961589&sni=passport.yandex.ru&type=raw#PenVPN9386028
+vless://95967c4e-f3ed-441c-b593-1b1e70f6154a@185.86.147.204:14443?path=%2Feuapws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=ras.rtkdvbr.cc#PenVPN9585953
 vless://2500e602-671c-4654-a602-c518b7282167@104.19.173.68:8080?security=none&encryption=none&host=2639w-throbbing-band-3840.xphnn6jp.workers.dev&type=ws#PenVPN8020797
 ss://ed809ef1-338d-4355-b9e8-2de0e522202f@104.19.229.21:2095?encryption=none&type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir&path=/&packetEncoding=xudp#PenVPN8952856
 ss://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.3.81:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#PenVPN9133726
