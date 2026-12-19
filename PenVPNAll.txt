@@ -5,6 +5,7 @@ vless://8f017030-79f8-4b7c-9762-02bc0aad07df@200.165.226.254:25570?security=real
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMmFfTlNPTmVWT2llX1h3SXY2bk5zNWFacnFGcEdnTQ@89.47.201.124:6464#PenVPN8494389
 ss://ab1cd3b1-db08-4088-9a1a-c4de97a62789@72.56.243.30:25566?encryption=none&flow=xtls-rprx-vision&fp=&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&security=reality&sid=43dcff53849b81e6&sni=kookas.fi&type=tcp#PenVPN9702494
 ss://4e72fa59-c7ba-4616-bd4a-8699f113d52b@45.141.76.7:2087?security=reality&encryption=none&pbk=8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=tse1.hat.onl&sid=ce680883ad484149#PenVPN7900939
+vless://878df5a3-3743-433b-b8cf-8120fc62000b@188.130.139.13:8506?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=figuno.karzino-connected.com&type=tcp#PenVPN9705868
 ss://714e1212-6707-471e-9f40-2fbd3d8d3b4b@201.24.49.233:4100?encryption=none&type=ws&security=none&path=%2Fv1&host=live.ok.ru#PenVPN7290451
 vless://ab1cd3b1-db08-4088-9a1a-c4de97a62789@72.56.243.30:25566?encryption=none&flow=xtls-rprx-vision&fp=&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&security=reality&sid=43dcff53849b81e6&sni=kookas.fi&type=tcp#PenVPN9701737
 ss://8f017030-79f8-4b7c-9762-02bc0aad07df@200.165.226.254:25570?security=reality&encryption=none&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=kookas.fi&sid=43dcff53849b81e6#PenVPN9123525
@@ -95,6 +96,5 @@ vless://103699bb-a974-4f7e-acf3-2ab6203613d6@vle-ams6coff.airfolder.me:443?mode=
 ss://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@ridge79.nookandladle.xyz:443?encryption=none&type=ws&security=tls&sni=ridge79.nookandladle.xyz&alpn=http/1.1&path=/api/ridge/r79-nl&host=ridge79.nookandladle.xyz&fp=safari#PenVPN9386881
 ss://14e71d03-01c8-472d-af4a-eb9d47367345@dl.tak2.uploadeliasiran02.ir:8443?security=reality&encryption=none&pbk=9UpuSUEgust4Chto6fjXmOSdMDWf_adp3Ps3_deyHTQ&headerType=none&fp=chrome&type=tcp&sni=www.aparat.com&sid=39b301abbc615e74#PenVPN9661599
 ss://552c7a2c-1da3-2139-bf81-dc6f17ff7963@188.130.231.154:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=entry12.hagrid-connected.com#PenVPN9659106
-ss://cf9b375b-0eff-4762-b312-1ed73c051940@cf.meiqiu816.top:2083?fp=chrome&host=cf.meiqiu816.top&path=%2Fcfws&security=tls&sni=cf.meiqiu816.top&type=ws#PenVPN9702451
 vless://71748931-046a-4b26-a61f-81f87950fda5@104.24.92.11:2087?path=/?TELEGRAM--i10VPN?ed&security=tls&alpn=http/1.1,h3,h2&encryption=none&insecure=0&host=vpn.parsvisit.org&fp=chrome&type=ws&allowInsecure=0&sni=vpn.parsvisit.org#PenVPN9705596
 vless://6ef3232c-06e3-4380-8277-a7b5f9c253df@client0.ryne-x.ir:2095?encryption=none&security=none&type=tcp#PenVPN9705562
