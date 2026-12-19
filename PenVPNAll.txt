@@ -69,6 +69,7 @@ ss://b538377e-c372-414d-bd02-becfed21852f@185.16.110.62:443?path=/usiHjIz&securi
 vless://2500e602-671c-4654-a602-c518b7282167@104.19.173.68:8080?security=none&encryption=none&host=2639w-throbbing-band-3840.xphnn6jp.workers.dev&type=ws#PenVPN8020797
 ss://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@168.113.137.79:443?alpn=http%2F1.1&fp=chrome&host=ridge79.nookandladle.xyz&path=%2Fapi%2Fridge%2Fr79-nl&security=tls&sni=ridge79.nookandladle.xyz&type=ws#PenVPN9702559
 vless://07c6f5e3-2898-4971-a9e7-23ce990efd44@KO.XORFUNO.IR:2096?mode=stream-up&path=%2F&security=tls&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=irsil5.wannexo.ir#PenVPN9704059
+vless://37af0181-5598-4aad-a040-d926bcb65757@185.22.234.129:443?path=/useraction/collect/8a64b355ef0c/&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=smartcdn.top&fp=chrome&type=ws&allowInsecure=0&sni=smartcdn.top#PenVPN9704667
 vless://083399de-c587-47b3-aa4b-7ae55e40d68f@45.82.138.106:1000?security=&encryption=none&headerType=none&type=tcp#PenVPN9704066
 vless://2e409cdc-d0c9-4fc0-b285-9371034b8002@1.glitchout.ir:443?security=none&encryption=none&headerType=none&type=tcp#PenVPN9704547
 vless://21d557b8-36cd-4e5b-983f-e94e933001a3@tun.pannexo.ir:2053?mode=auto&path=/&security=tls&encryption=none&insecure=0&host=tun2.pannexo.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=tun2.pannexo.ir#PenVPN9704366
@@ -97,4 +98,3 @@ vless://22c6684b-cd4f-4c8e-62e3-a17fc698471f@s2.zynetraq.ir:2087?alpn=h2,http/1.
 ss://c414a4dd-8d6f-48e3-a5b9-e5be24d28117@204.168.184.38:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U&security=reality&sid=af6bd9c40ec3b19b&sni=sberbank.ru&type=tcp#PenVPN7072117
 vless://8a3f7f73-1959-46ce-8f04-1b657ea56715@43.165.7.185:443?security=reality&encryption=none&pbk=5MU2xZRm3k2e1hqcTQ5PZxtf1qQSC8GA5FW-Is0cTSQ&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=ef93f16f#PenVPN9662643
 vless://4e96af02-a47b-4156-8281-ba977c6ba5c6@201.34.151.2:443?security=reality&encryption=none&pbk=xc3sNeKzCnglGYKtYD7pAex0uFFOA4UPjkzYvLUSE1E&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=spb3.stonebridge-static.com&sid=79406f9ed8480559#PenVPN9660329
-vless://07c6f5e3-2898-4971-a9e7-23ce990efd44@AO.XORFUNO.IR:2083?mode=stream-up&path=%2F&security=tls&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=irsil8.wannexo.ir#PenVPN9704058
