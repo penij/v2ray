@@ -1,3 +1,4 @@
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMmFfTlNPTmVWT2llX1h3SXY2bk5zNWFacnFGcEdnTQ@89.47.201.124:6464#PenVPN8494389
 vless://07c6f5e3-2898-4971-a9e7-23ce990efd44@KO.XORFUNO.IR:2096?mode=stream-up&path=%2F&security=tls&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=irsil5.wannexo.ir#PenVPN9704059
 vless://14e71d03-01c8-472d-af4a-eb9d47367345@dl.tak2.uploadeliasiran02.ir:8443?security=reality&encryption=none&pbk=9UpuSUEgust4Chto6fjXmOSdMDWf_adp3Ps3_deyHTQ&headerType=none&fp=chrome&type=tcp&sni=www.aparat.com&sid=39b301abbc615e74#PenVPN9661598
 vless://083399de-c587-47b3-aa4b-7ae55e40d68f@45.82.138.106:1000?security=&encryption=none&headerType=none&type=tcp#PenVPN9704066
@@ -23,7 +24,6 @@ vless://3b91c6b2-d867-43ff-be4b-5d0fea797110@gery.dimoby.ir:80?path=/WEbSOCKLET&
 vless://2e409cdc-d0c9-4fc0-b285-9371034b8002@1.glitchout.ir:443?security=none&encryption=none&headerType=none&type=tcp#PenVPN9704547
 vless://22428c22-49d3-4c3d-8636-8e723c94fdb2@mm-ir1.master-minds.ir:8443?security=reality&encryption=none&pbk=OZ3R7Mq7jNIeBo_xJa42rymze3CY0BBrjTdiIavyClw&headerType=none&fp=chrome&type=tcp&sni=speedtest.net&sid=0bbf8e26e31ea783#PenVPN9704370
 vless://14e71d03-01c8-472d-af4a-eb9d47367345@dl.tak2.uploadeliasiran01.ir:8443?encryption=none&security=reality&type=tcp&headerType=none&sni=www.aparat.com&fp=chrome&pbk=9UpuSUEgust4Chto6fjXmOSdMDWf_adp3Ps3_deyHTQ&sid=39b301abbc615e74#PenVPN9661596
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMmFfTlNPTmVWT2llX1h3SXY2bk5zNWFacnFGcEdnTQ@89.47.201.124:6464#PenVPN8494389
 vless://071851c4-622c-482f-be26-53fd19ec3477@01--ir.napsternetx.ir:1014?mode=stream-up&path=/assets&security=&encryption=mlkem768x25519plus.native.0rtt.R9j5g75DV8zcpqID3zCuG7yb1frQjYlt0UC5a_fwTRA&extra={"sessionIDKey":"100-1000"}&host=skyroom.online&type=xhttp#PenVPN9704046
 vless://22c6684b-cd4f-4c8e-62e3-a17fc698471f@s2.zynetraq.ir:2087?alpn=h2,http/1.1,h3&encryption=none&extra={"mode":"auto","xPaddingBytes":"100-1000"}&fp=chrome&host=s2.zynetraq.ir&mode=auto&path=/BetForward&pcs=0258c1ff5f1251a516a8ac42c354d3f757e43355dce7ac49e870acf3973ab711&security=tls&sni=s2.zynetraq.ir&type=xhttp&x_padding_bytes=100-1000#PenVPN9704377
 vless://1205caca-020f-4b79-a002-e344cc81fb2c@plt.starferi.ir:8460?security=none&encryption=none&headerType=none&type=tcp#PenVPN9704175
