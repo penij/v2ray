@@ -14,7 +14,6 @@ vless://a2e3d648-b272-403e-ae9a-7090c59543a7@api.vk-proxy.com:443?encryption=non
 vless://31c9a9c4-bcdb-40a8-a7c7-03215a15fa2e@ai-tw-entry.ninonakano.info:39673?security=reality&encryption=none&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=oracle.com&sid=89e0494514ec#PenVPN9704615
 vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?alpn=http%2F1.1&fp=qq&host=notes128.gazette.help&path=%2Fapi%2Fnotes%2Fv128-fi&security=tls&sni=notes128.gazette.help&type=ws#PenVPN9707596
 vless://ebd1c0d6-7ff4-4b9f-8692-237517a27a64@104.171.133.209:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=anyfile2file.com&pbk=mza5Hn1aolSz65qu-UwvBP3oesxMe25r11o4nxvikF0&sid=64c1fe36c7846400&type=tcp&headerType=none#PenVPN9707377
-vless://6c8d0d37-a4ba-47e9-9cdc-f8bfd668485c@194.55.239.206:443?alpn=h2&fp=qq&security=tls&serviceName=bedfe5b80d03&sni=cdn.land-new.shop&type=grpc#PenVPN9705545
 vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@82.202.182.12:5269?security=reality&encryption=none&pbk=dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ&headerType=none&type=tcp&sni=max.ru&sid=9473acb8aaf08627#PenVPN9704123
 vless://878df5a3-3743-433b-b8cf-8120fc62000b@188.130.139.13:8506?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=figuno.karzino-connected.com&type=tcp#PenVPN9705868
 vless://e75ad2eb-6c1f-45ce-8023-f5f10875df66@129.101.98.60:443?security=reality&encryption=none&pbk=lews1n_fypGexd_dMofEO4Vy1ULsFeVIFa90MMY3pm4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=ru7e2bab87cc39.eu-cdn539.com&sid=3992cc7fb9fcbe58#PenVPN9707270
@@ -28,3 +27,4 @@ vmess://eyJhZGQiOiIxMDQuMTYuMzIuMTQiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9z
 vless://43da38b6-16fa-47ee-a872-c225f6d7121c@104.16.254.199:443?host=senflarelink-node-08gxpi.pages.dev&path=%2Ffp%3Dchrome&security=tls&sni=senflarelink-node-08gxpi.pages.dev&type=ws#PenVPN9704825
 vmess://eyJhZGQiOiIxODguMTE0Ljk5LjEzNyIsImFpZCI6MCwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6IiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJuZXQiOiJ3cyIsInBhdGgiOiJcL2xNbnNaVU40XC8iLCJwb3J0Ijo4NDQzLCJwcyI6IlBlblZQTjk3MDIxMjciLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 ss://ed809ef1-338d-4355-b9e8-2de0e522202f@104.19.229.21:2095?encryption=none&type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir&path=/&packetEncoding=xudp#PenVPN8952856
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpobGttTVF1X0dGSjRIdUloVzJrempObGt0UUJRdFpZQg@1.1.1.1:1080#PenVPN7904924
