@@ -30,6 +30,7 @@ ss://ccf77c73-e06f-4bca-8fa7-08806ada8360@104.25.140.242:443?path=/ef76a487a3a6a
 vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@162.159.128.113:443?fp=firefox&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#PenVPN10484497
 ss://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.18.153.10:443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws&fp=qq#PenVPN10481788
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@185.193.30.94:2083?path=/&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#PenVPN9701899
+ss://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@162.159.128.113:443?fp=firefox&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#PenVPN10494297
 trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#PenVPN9717442
 vless://97514cec-cf70-42b1-9743-3f89122adc8e@104.16.244.34:2053?sni=cffq.pages.dev&type=ws&host=cffq.pages.dev&path=/?ed=2560fp=chrome&security=tls#PenVPN10485501
 vmess://eyJhZGQiOiIyMDMuMzAuMTkwLjE5MSIsImFpZCI6MCwiaG9zdCI6Im9wbGcxLnpodWppY24yLmNvbSIsImlkIjoiNTZhMjE4OGItMmFiNy00MDJjLWI5YjgtMzQ4NDdmZGYwOTU4IiwibmV0Ijoid3MiLCJwYXRoIjoiXC81UU5ST1NSViIsInBvcnQiOjQ0MywicHMiOiJQZW5WUE4xMDQ4ODgzMSIsInRscyI6InRscyIsInR5cGUiOiJhdXRvIiwic2VjdXJpdHkiOiJhdXRvIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwic25pIjoiIn0=
@@ -97,4 +98,3 @@ ss://2b13caf5-073d-4e98-8026-0c613ad6324e@network.ezhiknet.work:80?alpn=h2%2Chtt
 vless://737818a5-34f7-45c9-b0ed-f5a73929bb12@nl1-tun.serviceinfo7.ir:1006?encryption=none&fp=chrome&pbk=zJStaSJao9ElkvyS4oxcSJqgFR7VH6_e1A4a2BnVGxc&security=reality&sid=d66a90bb6137e38b&sni=www.numberland.ir&type=tcp#PenVPN10485040
 vless://a8d41546-37ba-4be7-b466-a6b4075650ca@04--gr.napsternetx.ir:999?mode=stream-up&path=/&security=&encryption=mlkem768x25519plus.native.0rtt.YvqML0SwYZoQtMkuTqTWZW467ie-DWmT9jaC4U6H61c&extra={"sessionIDKey":"100-1000"}&host=myket.ir&type=xhttp#PenVPN10485763
 vless://737818a5-34f7-45c9-b0ed-f5a73929bb12@gr1-tun.serviceinfo7.ir:1001?encryption=none&fp=chrome&pbk=zJStaSJao9ElkvyS4oxcSJqgFR7VH6_e1A4a2BnVGxc&security=reality&sid=d66a90bb6137e38b&sni=www.numberland.ir&type=tcp#PenVPN10485039
-vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@45.131.41.209:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=park-notes.online&fp=chrome&pbk=0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE&sid=468c24cd9125cb78&type=tcp&headerType=none#PenVPN10483689
