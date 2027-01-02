@@ -67,6 +67,7 @@ vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@162.159.128.113:443?fp=firefox&host
 vless://33ad0b97-01c5-48b0-8530-440b90e756aa@www.hcaptcha.com:80?host=worker3.faniw6556.workers.dev&path=/ZSwEHuFy9lC7zgDp?ed=2560&security=none&type=ws#PenVPN10484047
 ss://50414e45-4c5f-5a45-5553-5d832e3578a6@5.10.247.181:2053?type=ws&path=%2Fstream%2FPANEL_ZEUS%2F5d832e3578a6&host=fjzkrgecucts.qoz558elut0s.workers.dev&security=tls&sni=fjzkrgecucts.qoz558elut0s.workers.dev#PenVPN9714779
 ss://65d2346b-ec71-480f-9b28-77408fcc5461@iran.ryanserver.ir:8443?spx=%2F95036861c1df83d&pbk=eh2m06vy7zNNXoi3rZ1q0ue0ayCiXEhY7TLEU9xBxWI&fp=chrome&type=tcp&sni=www.sony.co.il&encryption=none&headerType=none&sid=fa1128f1693a&security=reality#PenVPN12708949
+ss://50414e45-4c5f-5a45-5553-872babc7e24d@45.131.4.152:443?path=/stream/PANEL_ZEUS/872babc7e24d/loc-0&security=tls&encryption=none&insecure=0&host=1jzx8seluqcs.mahdiharchegani.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=1jzx8seluqcs.mahdiharchegani.workers.dev#PenVPN12716049
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.210.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#PenVPN12715898
 ss://a4e9d95f-1b2a-4495-aea7-23b35b750643@cdns.doon.eu.org:443?&security=tls&fp=chrome&sni=senflarelink-node-pytprb.pages.dev&type=ws&headerType=none&host=senflarelink-node-pytprb.pages.dev&path=/#PenVPN10495500
 trojan://zhs000666@104.17.187.57:443?host=666-4sd.pages.dev&path=%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw&security=tls&sni=666-4sd.pages.dev&type=ws&fp=firefox#PenVPN9717562
@@ -97,4 +98,3 @@ vless://a4e9d95f-1b2a-4495-aea7-23b35b750643@104.16.243.52:443?&security=tls&fp=
 ss://878df5a3-3743-433b-b8cf-8120fc62000b@188.130.233.23:8506?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=loravu.karzino-connected.com&type=tcp#PenVPN10495112
 ss://737818a5-34f7-45c9-b0ed-f5a73929bb12@usa1-tun.serviceinfo7.ir:1005?encryption=none&fp=chrome&pbk=zJStaSJao9ElkvyS4oxcSJqgFR7VH6_e1A4a2BnVGxc&security=reality&sid=d66a90bb6137e38b&sni=www.numberland.ir&type=tcp#PenVPN10494842
 trojan://123456@104.18.35.86:2096?allowInsecure=1&sni=321dfbc6.uir-9i6.pages.dev&type=ws&host=321dfbc6.uir-9i6.pages.dev&path=/#PenVPN9717373
-vless://50414e45-4c5f-5a45-5553-872babc7e24d@45.131.4.152:443?path=/stream/PANEL_ZEUS/872babc7e24d/loc-0&security=tls&encryption=none&insecure=0&host=1jzx8seluqcs.mahdiharchegani.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=1jzx8seluqcs.mahdiharchegani.workers.dev#PenVPN12715860
